@@ -1,0 +1,260 @@
+[
+  {
+    "id": "main_entrance",
+    "name": "the entrance hall",
+    "description": "The entrance hall.\nThe kind of place that's impressive during the day, when there are tourists and guided tours and overpriced audio guides. At 3 at night it's just marble and echoes and the faint smell of floor wax. Your footsteps sound like accusations.\nThe main hall stretches ahead of you. To your left, the security desk — lamp still on, chair pushed back in a hurry. A half-finished cup of coffee on the counter.\nStill warm.",
+    "vdescription": "The marble entrance hall. Your footsteps still sound like accusations.",
+    "exits": {
+      "west": "museum_shop",
+      "east": "info_booth",
+      "south": "ticket_sales",
+      "north": "cloakroom",
+      "up": "first_floor_entrance"
+    }
+  },
+  {
+    "id": "museum_shop",
+    "name": "the Rijksmuseum shop",
+    "description": "The Rijksmuseum shop.\nDuring the day this place moves Rembrandt fridge magnets and expensive art books that nobody ever actually reads. At 3 at night it's just rows of silent merchandise staring back at you in the dark. Tote bags. Postcards. A display of Nachtwacht snow globes, the little captain frozen mid-gesture, going nowhere.\nThere's nothing here. Just the particular sadness of a gift shop after hours — all that cheerful commerce reduced to shadows and price tags.\nThe security office is up the stairs to the north.",
+    "vdescription": "Tote bags. Postcards. The snow globe you didn't shake a second time.",
+    "exits": {
+      "east": "main_entrance",
+      "north": "security_office",
+      "west": "zero_floor_cafe"
+    }
+  },
+  {
+    "id": "security_office",
+    "name": "the security office",
+    "description": "Security office.\nA small room that smells like stale coffee and quiet desperation. The kind of job where you watch sixteen monitors showing nothing happening, eight hours a night, five nights a week. Dekker had been doing this for eleven years, according to the duty roster pinned to the wall.\nEleven years of nothing happening.\nUntil tonight.\nThe monitors are still running. Fourteen cameras showing empty galleries, long shadows, the occasional reflection that makes your hand drift toward your holster before your brain catches up. One monitor is dark. Camera 7 — according to the label. You check the map on the wall.\nOn the desk: a logbook, open to tonight's entry. Dekker's handwriting gets progressively worse toward the bottom of the page. The last line is just three words.\n\"The eyes moved.\"",
+    "vdescription": "Dekker's desk. The logbook. Camera 7 still dark.",
+    "exits": {
+      "south": "museum_shop"
+    }
+  },
+  {
+    "id": "info_booth",
+    "name": "the information booth",
+    "description": "The Info booth.\nA small island of bureaucracy in the middle of the entrance hall. During the day there's probably a cheerful person here who knows exactly which room Vermeer's milkmaid is in and pretends not to mind being asked forty times a day. Tonight the chair is empty, the brochure racks are fully stocked, and a small hand-lettered sign reads \"Back in 5 minutes.\".\nIt's been there since closing time.\nYou leaf through a museum map anyway. Old habit. It's the kind of thing that makes you feel like you have a plan.\nYou don't have a plan.",
+    "vdescription": "The \"Back in 5 minutes\" sign. Still waiting.",
+    "exits": {
+      "west": "main_entrance",
+      "east": "multimedia_room"
+    }
+  },
+  {
+    "id": "ticket_sales",
+    "name": "the ticket sales",
+    "description": "A row of counters stretching across the southern end of the entrance hall. During the day there are queues here, tourists clutching credit cards, school groups, the occasional argument about whether a museum membership from 2019 is still valid.\nTonight the counters are empty and the little \"Next please\" signs point at nothing.\nYou check behind the counters out of habit. Nothing unusual. Just the quiet dignity of a workplace after hours — someone's cardigan draped over a chair, a half-finished sudoku, a coffee mug with \"World's Okayest Colleague\" printed on it.\nYou relate to that mug more than you'd like to admit.",
+    "vdescription": "Empty counters. The sudoku, unfinished.",
+    "exits": {
+         "north": "main_entrance",
+         "south": "lockers"
+    }
+  },
+  {
+    "id": "lockers",
+    "name": "the lockers",
+    "description": "A long corridor of metal lockers, the kind you find in every museum, every swimming pool, every place where people are briefly separated from their belongings. They all look the same. They all smell the same — that particular combination of old metal and other people's coats.\nMost are empty, doors hanging open. A few are closed.\nYou give one of the closed ones a rattle. Locked. You move on. This is not what you're here for.\nAlthough.\nYou make a mental note. People hide things in lockers.",
+    "vdescription": "Rows of metal doors. Some still closed. People hide things in lockers.",
+    "exits": {
+      "north": "ticket_sales",
+      "south": "zero_floor_toilets"
+    }
+  },
+  {
+    "id": "zero_floor_toilets",
+    "name": "the first restroom corridor",
+    "description": "A small corridor that smells exactly like you'd expect a museum restroom corridor to smell at 3 at night. Cleaning products and something underneath that no amount of cleaning products ever quite defeats.\nTo the west, the women's restroom and baby changing facilities. To the east, the men's restroom and accessible toilet.\nYou've investigated murder scenes in worse places. Not many, but some.",
+    "vdescription": "Cleaning products and something underneath. You've been in worse places.",
+    "exits": {
+      "north": "lockers",
+      "west": "zero_floor_toilets_female",
+      "east": "zero_floor_toilets_male"
+    }
+  },
+  {
+    "id": "zero_floor_toilets_male",
+    "name": "Men's Restroom & Accessible Toilet",
+    "description": "Same as the women's restroom but with worse aim and a broken hand dryer that someone has taped a handwritten \"OUT OF ORDER\" sign to. The sign looks like it's been there since the Balkenende administration.\nThe accessible toilet door is slightly ajar. You push it open with your foot, hand on your holster.\nA mop. A bucket. Someone's lunch bag on the floor.\nYou holster your weapon and make a quiet promise to yourself to never tell anyone about this moment.",
+    "vdescription": "The broken hand dryer. The mop. The promise you made to yourself.",
+    "exits": {
+      "west": "zero_floor_toilets"
+    }
+  },
+  {
+    "id": "zero_floor_toilets_female",
+    "name": "Women's Restroom & Baby Changing",
+    "description": "Women's Restroom & Baby Changing.\nClean. Functional. A row of sinks with those aggressive motion-sensor taps that either spray you immediately or ignore you completely, no middle ground. Someone has left a pushchair folded against the wall next to the baby changing station, a small sock hanging off one of the handles.\nYou look at the sock for a moment.\nYou leave it alone. Some things are not part of the investigation.",
+    "vdescription": "The pushchair. The small sock. Not your department.",
+    "exits": {
+      "east": "zero_floor_toilets"
+    }
+  },
+  {
+    "id": "multimedia_room",
+    "name": "the Multimedia Room",
+    "description": "A dark room full of screens that are supposed to be off but aren't quite — they cycle through screensavers showing famous paintings in slow dissolve. Rembrandt fading into Vermeer fading into Frans Hals, all those faces drifting past in the dark.\nIt's completely fine. Totally normal. You are a professional.\nThere are headphone stations along the walls, little plaques explaining the Golden Age in six languages. A projector on the ceiling that during the day presumably shows something educational and slightly too long.\nTonight it casts a pale rectangle of light on the opposite wall.\nJust a rectangle. Nothing in it.\nYou check anyway.",
+    "vdescription": "Paintings dissolving into each other on screens. Still completely fine.",
+    "exits": {
+      "north": "picknick_room",
+      "west": "info_booth"
+    }
+  },
+  {
+    "id": "zero_floor_cafe",
+    "name": "the first floor café",
+    "description": "Chairs upturned on tables, the way cafés look after hours — like a small city after an orderly evacuation. The espresso machine sits cold and silent on the counter. A chalkboard menu offers a \"Dagschotel\" that expired sometime yesterday.\nYou stand in the middle of the room and think about coffee. Real coffee. Hot coffee. The kind you didn't have time to make before driving here in the rain at 3 at night.\nThe espresso machine is not complicated. You've seen worse.\nYou leave it alone. You're here professionally.\nYou think about it for another moment.\nYou leave it alone.",
+    "vdescription": "Cold espresso machine. You still haven't touched it.",
+    "exits": {
+      "east": "museum_shop"
+    }
+  },
+  {
+    "id": "picknick_room",
+    "name": "Picknick Room",
+    "description": "A room full of reclaimed wood furniture — the kind of deliberately rustic aesthetic that costs more than it looks. During the day, children sit here drawing their own versions of the Nachtwacht, tongues out in concentration, completely unaware they're sitting in one of the most famous museums in the world.\nTonight there are half-finished drawings still on the tables. Crayons scattered around. Someone drew a very competent Night Watch captain, considering they were probably eight years old.\nYou look at it for a moment.\nThe captain's eyes are just dots.\nYou move on.",
+    "vdescription": "Reclaimed wood furniture. The child's drawing. Those two dots for eyes.",
+    "exits": {
+      "south": "multimedia_room",
+      "north": "philips_wing"
+    }
+  },
+  {
+    "id": "philips_wing",
+    "name": "the Philips Wing",
+    "description": "The temporary exhibition space. Whatever was hanging here last month is gone now — the walls show the ghosts of picture hooks and the slightly different shade of paint where frames used to be. A new exhibition is being installed, half-finished crates stacked against one wall, bubble wrap everywhere.\nInternational loans, according to the signage still going up. Paintings travelling from museums across Europe, temporarily homeless, temporarily here.\nYou look at the crates.\nSomeone has been here recently. One of them is open.",
+    "vdescription": "Temporary exhibitions. International loans. One crate still open.",
+    "exits": {
+      "south": "picknick_room",
+      "west": "rijksrestaurant"
+    }
+  },
+  {
+    "id": "rijksrestaurant",
+    "name": "Rijksmuseum Restaurant",
+    "description": "Rijksmuseum Restaurant.\nThe kind of restaurant where lunch costs what dinner should, and dinner costs what a small car should. White tablecloths, crystal glasses, the whole performance. During the day there are people here who expense their meals and don't look at the prices.\nTonight the tables are set for tomorrow's service. Perfectly aligned cutlery, folded napkins, wine glasses catching the emergency lighting and throwing little rainbows on the ceiling.\nNobody here to appreciate the rainbows.\nThrough the swing doors to the north, the kitchen. The smell of industrial cleaning fluid and something that was probably very expensive this morning.",
+    "vdescription": "White tablecloths. Crystal glasses. Nobody here to appreciate the rainbows.",
+    "exits": {
+      "east": "philips_wing",
+      "north": "rijksrestaurant_kitchen"
+    }
+  },
+  {
+    "id": "rijksrestaurant_kitchen",
+    "name": "Restaurant Kitchen",
+    "description": "All stainless steel and fluorescent light. The kind of place that runs on military precision during service and looks like a crime scene afterwards. Somebody did the closing clean but not quite thoroughly enough — there's a stock pot still on the stove, a knife block with one knife missing, a whiteboard with tomorrow's menu in aggressive block capitals.\nDAGSCHOTEL: WATERZOOI MET NOORDZEEVIS.\nYou check the walk-in fridge out of professional habit. Shelves of prepped ingredients, labeled and dated with the kind of obsessive organization that collapses entirely under pressure. A whole salmon staring at you from the middle shelf.\nYou stare back.\nThe salmon blinks first.\nThere's a door at the back. Staff exit, according to the sign. It's unlocked.",
+    "vdescription": "Stainless steel and fluorescent ghosts. One knife still missing from the block.",
+    "exits": {
+      "south": "rijksrestaurant"
+    }
+  },
+  {
+    "id": "cloakroom",
+    "name": "the cloakroom",
+    "description": "The cloakroom.\nA free service, according to the sign. Leave your backpack, your umbrella, your baby carrier. The staff will look after it.\nTonight there's no staff. Just rows of numbered hooks, most of them empty. A few forgotten umbrellas. Someone's rain jacket, slightly damp. A child's lunchbox with a sticker of a dinosaur on it.\nYou check the lost property shelf behind the counter. The usual archaeology of human absent-mindedness — a single glove, a phone charger, a paperback with a boarding pass as a bookmark. The flight was three weeks ago.\nSomeone missed that flight, or didn't.\nYou move on.",
+    "vdescription": "Empty hooks. Forgotten umbrellas. Someone missed their flight.",
+    "exits": {
+      "south": "main_entrance"
+    }
+  },
+  {
+    "id": "first_floor_entrance",
+    "name": "First Floor Entrance",
+    "description": "The main artery of the museum. High ceilings, stone floors, the kind of architecture that makes you feel appropriately small. Somewhere above you, the Nachtwacht. Somewhere outside, a drunk cyclist is probably riding through the underpass without a light, blissfully unaware that the country's most famous painting is thirty meters away.\nThe atrium opens up ahead. To your left and right, the galleries begin.",
+    "vdescription": "High ceilings, stone floors. Somewhere above you, the Nachtwacht.",
+    "exits": {
+      "down": "main_entrance",
+      "east": "gallery_1_18",
+      "west": "gallery_1_5",
+      "up": "great_hall"
+    }
+  },
+  {
+    "id": "gallery_1_18",
+    "name": "Gallery 1.18 — Van Gogh",
+    "description": "Vincent van Gogh. The man who cut off his ear, sold one painting in his entire lifetime, and is now worth billions to people who wouldn't have given him the time of day. There's probably a lesson there. You're too tired to figure out what it is.\nThe self-portraits line the walls. All those versions of the same haunted face, watching you cross the room with your flashlight. He doesn't look surprised to see you. He looks like he's been expecting something to go wrong for a very long time.\nYou know the feeling, Vincent.",
+    "vdescription": "Van Gogh's self-portraits. All that haunted expectation of things going wrong.",
+    "exits": {
+      "west": "first_floor_entrance",
+      "east": "gallery_1_17"
+    }
+  },
+  {
+    "id": "gallery_1_17",
+    "name": "Gallery 1.17 — Diorama",
+    "description": "Gallery 1.17 — Nederland Overzee\nThe colonial guilt room. Every museum has one, or should. This one does the job quietly and thoroughly — maps, trade routes, the polished machinery of empire laid out in glass cases under soft lighting.\nBut the dioramas are something else.\nSmall wooden boxes behind glass, each one a miniature world frozen in 1820. Paramaribo. Government Square. A plantation festival. Tiny figures, impossibly detailed, going about their lives in a box the size of a shoebox. The work of a man called Gerrit Schouten, who apparently looked at the world around him and thought: I should preserve this. Exactly as it is.\nYou lean in close to one of them. A crowd of figures around a dancing tent. Everyone frozen mid-gesture.\nYou straighten up.\nYou've had enough of things that don't move but look like they should.",
+    "vdescription": "he dioramas. Tiny frozen worlds. You've had enough of things that don't move.",
+    "exits": {
+      "west": "gallery_1_18",
+      "north": "library"
+    }
+  },
+  {
+    "id": "library",
+    "name": "the library",
+    "description": "Cuypers Library\nYou were not expecting this.\nFloor-to-ceiling bookshelves, neo-Gothic arches, the kind of room that makes you feel like you've accidentally walked into someone's fever dream about what a library should look like. Pierre Cuypers designed this in 1885 and apparently decided that if you're going to have a library, you might as well make people feel genuinely unworthy of books.\n400,000 volumes. Art history, auction catalogues, periodicals going back to the nineteenth century. Everything anyone ever wrote about Dutch painting, Dutch painters, Dutch forgeries—\nYou stop.\nYou pull out a chair and sit down at the long reading table.\nThere's a book open. Left here recently, judging by the bookmark still warm — well, not literally warm. But recent. Someone was doing research.\nThe open page is about authentication techniques. Specifically, about the ones that didn't exist before 1950.",
+    "vdescription": "400,000 books. One left open. Authentication techniques before 1950.",
+    "exits": {
+      "south": "gallery_1_17"
+    }
+  },
+  {
+    "id": "gallery_1_5",
+    "name": "Gallery 1.5 — The Cannon Room",
+    "description": "Nobody tells you there's a room full of cannons in the Rijksmuseum. You just turn a corner and there they are — bronze, massive, sitting on their wooden carriages like they're waiting for orders that are three hundred years late.\nThe oldest one is from 1633. Cast in bronze, decorated with the VOC monogram, aimed at nothing in particular across a darkened gallery. It came back from somewhere it probably shouldn't have gone.\nIt's pointed directly at the doorway you just walked through.\nYou make a mental note not to take it personally.",
+    "vdescription": "The cannons. Bronze, patient, aimed at the door you came through.",
+    "exits": {
+      "east": "first_floor_entrance"
+    }
+  },
+  {
+    "id": "great_hall",
+    "name": "the Great Hall",
+    "description": "You weren't ready for this.\nMosaic floors. Stained glass windows, three of them, each dedicated to one of the arts — Painting, Architecture, Sculpture — throwing faint coloured light across the floor even at 3 at night. Vaulted ceilings decorated with enough detail to keep a person busy for a week. Paintings covering the walls, allegorical figures representing patriotic virtues that nobody under sixty could name anymore.\nCuypers built this in 1885 and was apparently not interested in understatement.\nYour flashlight is embarrassingly small in here.\nAhead of you, the Gallery of Honour stretches into the darkness. Long, straight, inevitable — like the nave of a cathedral. The architects knew what they were doing. At the end of the nave, in every cathedral, you find the altar.\nYou already know what's at the end of this one.",
+    "vdescription": "Mosaics, stained glass, vaulted ceilings. Your flashlight still embarrassingly small.",
+    "exits": {
+      "down": "first_floor_entrance",
+      "north": "honour_gallery_1"
+    }
+  },
+  {
+    "id": "honour_gallery_1",
+    "name": "the Gallery of Honour I",
+    "description": "Gallery of Honour I\nThe first alcoves open up on either side. Cast iron beams overhead, each one inscribed with a painter's name. Rembrandt. Vermeer. Hals. The roll call of the Golden Age, rendered in metal, permanent, non-negotiable.\nThe paintings watch you pass.\nYou've been watched by paintings before. Every detective has. Portraits follow you with their eyes — it's a trick of perspective, nothing more, you learned that at school. The pupils are painted looking straight ahead and the geometry does the rest.\nYou know this.\nTo your left, Vermeer's milkmaid pours her jug of milk with the calm concentration of someone who has been doing exactly this for three hundred and sixty years and sees no reason to stop. To your right, a Jan Steen domestic scene — chaos, laughter, someone drunk, a dog stealing food. Seventeenth century Netflix.\nThe gallery continues ahead. Darker toward the middle.",
+    "vdescription": "The milkmaid pours her milk. Jan Steen's chaos. Everyone watching.",
+    "exits": {
+      "south": "great_hall",
+      "north": "honour_gallery_2"
+    }
+  },
+  {
+    "id": "honour_gallery_2",
+    "name": "the Gallery of Honour II",
+    "description": "Gallery of Honour II\nThe middle section. The coats of arms of the eleven Dutch provinces look down from the semi-circular wall sections above — Groningen, Friesland, Utrecht, all the way down to Zeeland. Watching over their national treasure like a committee that can't agree on anything but somehow produced Rembrandt.\nIt's colder here. Or it feels colder. Old buildings do that — they have their own internal weather, their own logic of warm and cold that has nothing to do with thermostats.\nYou stop.\nSomething moved.\nYou hold your flashlight steady. Left alcove. A large canvas, dark background, figures emerging from shadow the way Rembrandt always did — as if they were being born out of darkness rather than painted onto it.\nNothing moved. The figures are frozen. Of course they are.\nYou stand there for another moment anyway.\nAhead, the gallery narrows slightly before opening up again. You can feel it at the end now — that particular weight of a very large, very famous painting in a very dark room.\nYou keep walking.",
+    "vdescription": "The cold section. The coats of arms. Something that didn't move.",
+    "exits": {
+      "south": "honour_gallery_1",
+      "north": "honour_gallery_3"
+    }
+  },
+  {
+    "id": "honour_gallery_3",
+    "name": "the Gallery of Honour III",
+    "description": "Gallery of Honour III\nYou can see it from here.\nNot clearly — the Night Watch Gallery is still ahead, still dark, still keeping its secrets. But the scale of it registers even from a distance. The painting is two and a half metres tall and three and a half metres wide and it has a presence that has nothing to do with art history or tourist brochures. It's just very large and very old and it has been looked at by more people than you will ever meet.\nYou slow down without meaning to.\nThe last alcoves on either side. More portraits, more militia companies, more seventeenth century men who wanted to be remembered and got their wish. They all look vaguely irritated, the way important men in portraits always do. As if sitting still for a painter was beneath them but they did it anyway because posterity demanded it.\nYou're almost there.\nYou catche something on the floor. A scuff mark. Recent — the cleaning crew would have caught anything older. Someone walked through here tonight, and they weren't walking casually.\nThey were running.",
+    "vdescription": "The scuff mark on the floor. Someone was running.",
+    "exits": {
+      "south": "honour_gallery_2",
+      "north": "nightwatch_gallery"
+    }
+  },
+  {
+    "id": "nightwatch_gallery",
+    "name": "the Night Watch Gallery",
+    "description": "There it is.\nYou've seen it in books, on postcards, on the tote bags in the shop downstairs. You've seen it reproduced on coffee mugs and mouse pads and the sides of tourist buses. None of it prepared you for this.\nThe Night Watch fills the entire end wall. Captain Frans Banninck Cocq in black, his lieutenant in yellow, seventeen militiamen and a small girl with a dead chicken on her belt, all frozen mid-stride in the moment Rembrandt decided to capture them in 1642. The light falls from nowhere and everywhere at once. The figures push forward out of the darkness as if they're about to step off the canvas entirely.\nYou stand very still.\nThe gallery is enormous, purpose-built, designed around this single painting. Everything in this room exists to serve those two and a half by three and a half metres of oil on canvas. The bench in the middle. The lighting rig above, dark now. The glass panel — part of an ongoing restoration project, a large transparent box around the painting so the restorers can work without the public breathing on it.\nThe glass.\nYou walk closer.\nThe captain's eyes catch your flashlight. Dark pupils, painted straight ahead, following you across the room the way portrait eyes always do.\nExcept.\nYou stop two metres from the glass.\nThere's a reflection in it. Not yours. Something behind the painting — a faint light source, intermittent, rhythmic.\nSomeone is behind the Night Watch.",
+    "vdescription": "The captain and his men, frozen mid-stride. The reflection in the glass that started all of this.",
+    "exits": {
+      "south": "honour_gallery_3"
+    }
+  }
+]

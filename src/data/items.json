@@ -1,0 +1,79 @@
+[
+  {
+    "id": "flashlight",
+    "name": "a flashlight",
+    "description": "A small, handheld flashlight. It has a single button on the side and a slightly worn grip. The light it emits is bright and focused, perfect for illuminating dark corners and finding hidden details.",
+    "location": "security_office",
+    "fixture": false
+  },
+  {
+    "id": "key",
+    "name": "a flashlight",
+    "description": "A small, handheld flashlight. It has a single button on the side and a slightly worn grip. The light it emits is bright and focused, perfect for illuminating dark corners and finding hidden details.",
+    "location": "security_office",
+    "fixture": false
+  },
+  {
+    "id": "book",
+    "name": "an open book",
+    "description": "A heavy reference work on authentication techniques. The open page discusses methods that didn't exist before 1950. Someone has underlined a paragraph in pencil. Recently — the pencil dust hasn't settled.",
+    "location": "library",
+    "fixture": true
+  },
+  {
+    "id": "crate",
+    "name": "an open crate",
+    "description": "A large wooden shipping crate, partially unpacked. International loan stickers from three different European museums. The packing material inside has been disturbed. Whatever was in here, it wasn't fragile — or someone stopped caring about that.",
+    "location": "philips_wing",
+    "fixture": true
+  },
+  {
+    "id": "locker",
+    "name": "locker 42",
+    "description": "One of the few locked lockers. There's a four-digit combination lock on it. Someone scratched a small VOC monogram into the paint near the handle. Subtle as a cannon.",
+    "location": "lockers",
+    "fixture": true
+  },
+  {
+    "id": "note",
+    "name": "a folded document",
+    "description": "Restoration schedules, official looking, stamped and signed. Except the signature is slightly wrong — you've seen enough forgeries in sixteen years to know. Someone has been scheduling late night 'restoration sessions' every second Tuesday for two years. Always the same painting.",
+    "location": "lockers",
+    "fixture": false
+  },
+  {
+    "id": "monitor",
+    "name": "a security monitor",
+    "description": "Sixteen monitors showing empty galleries. Fourteen cameras running. One dark. The label reads: Camera 7. You check the map on the wall. Camera 7 covers the Night Watch Gallery.",
+    "location": "security_office",
+    "fixture": true
+  },
+  {
+    "id": "logbook",
+    "name": "a security logbook",
+    "description": "Dekker's logbook, open to tonight's entry. His handwriting gets progressively worse toward the bottom of the page. The last line reads: 'The eyes moved.'",
+    "location": "security_office",
+    "fixture": true
+  },
+  {
+    "id": "cannon",
+    "name": "a bronze cannon",
+    "description": "A VOC cannon from 1633, aimed at nothing in particular. Heavy, cold, and hollow. Very hollow. You shine your flashlight down the barrel. There's something inside that definitely wasn't there in 1633.",
+    "location": "gallery_1_5",
+    "fixture": true
+  },
+  {
+    "id": "dekker",
+    "name": "a test fixture",
+    "description": "A simple test fixture used for testing purposes. It has a basic design and is not meant for any specific use. It serves as a placeholder item in the game.",
+    "location": "nightwatch_gallery",
+    "fixture": true
+  },
+  {
+    "id": "tube",
+    "name": "a metal tube",
+    "description": "A small waterproof tube, the kind used for storing documents. It was inside the cannon barrel. Someone used a seventeenth century weapon as a dead drop. You have to admire the audacity.",
+    "location": "gallery_1_5",
+    "fixture": false
+  }
+]
