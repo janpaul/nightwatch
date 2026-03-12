@@ -16,6 +16,10 @@ pub fn handle_debug(state: &GameState) -> GameState {
         println!("Inventory: {}", state.inventory.join(", ").red());
         println!(" flashlight_on={}", state.flags.flashlight_on.to_string().red());
         println!("Visited rooms: {}", state.visited_rooms.join(", ").red());
+
+        let mut sorted: Vec<&String> = state.active_items.iter().collect();
+        sorted.sort();
+        println!("Active items: {:#?}", sorted);
     }
     state.clone()
 }

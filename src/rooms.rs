@@ -29,8 +29,8 @@ pub fn describe_room(state: &GameState) {
     let room = get_room_by_id(state.current_room.as_str()).unwrap();
     // if visited before, show short description, otherwise show long description
     if state.visited_rooms.contains(&state.current_room) {
-        println!("{}", room.vdescription.yellow());
+        println!("{}", room.vdescription.blue());
     } else {
-        println!("{}", room.description.yellow());
+        println!("{}", room.description.blue());
     }
 }

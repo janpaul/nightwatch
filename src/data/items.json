@@ -1,29 +1,22 @@
 [
   {
     "id": "flashlight",
-    "name": "a flashlight",
-    "description": "A small, handheld flashlight. It has a single button on the side and a slightly worn grip. The light it emits is bright and focused, perfect for illuminating dark corners and finding hidden details.",
-    "location": "security_office",
-    "fixture": false
-  },
-  {
-    "id": "key",
-    "name": "a flashlight",
+    "name": "flashlight",
     "description": "A small, handheld flashlight. It has a single button on the side and a slightly worn grip. The light it emits is bright and focused, perfect for illuminating dark corners and finding hidden details.",
     "location": "security_office",
     "fixture": false
   },
   {
     "id": "book",
-    "name": "an open book",
+    "name": "open book",
     "description": "A heavy reference work on authentication techniques. The open page discusses methods that didn't exist before 1950. Someone has underlined a paragraph in pencil. Recently — the pencil dust hasn't settled.",
     "location": "library",
     "fixture": true
   },
   {
     "id": "crate",
-    "name": "an open crate",
-    "description": "A large wooden shipping crate, partially unpacked. International loan stickers from three different European museums. The packing material inside has been disturbed. Whatever was in here, it wasn't fragile — or someone stopped caring about that.",
+    "name": "open crate",
+    "description": "A large wooden shipping crate, partially unpacked. International loan stickers from three different European museums. The packing material inside has been disturbed. And there, tucked underneath the bubble wrap — a cheap burner phone.",
     "location": "philips_wing",
     "fixture": true
   },
@@ -35,45 +28,136 @@
     "fixture": true
   },
   {
+    "id": "shadow",
+    "name": "a shadow",
+    "description": "Someone was here recently. A scuff mark on the floor, a locker door still swinging slightly. Whoever camera 3 picked up — they're gone now. You're thirty seconds too late.",
+    "location": "lockers",
+    "fixture": true
+  },
+  {
     "id": "note",
-    "name": "a folded document",
+    "name": "folded document",
     "description": "Restoration schedules, official looking, stamped and signed. Except the signature is slightly wrong — you've seen enough forgeries in sixteen years to know. Someone has been scheduling late night 'restoration sessions' every second Tuesday for two years. Always the same painting.",
     "location": "lockers",
     "fixture": false
   },
   {
-    "id": "monitor",
-    "name": "a security monitor",
-    "description": "Sixteen monitors showing empty galleries. Fourteen cameras running. One dark. The label reads: Camera 7. You check the map on the wall. Camera 7 covers the Night Watch Gallery.",
+    "id": "monitors",
+    "name": "bank of security monitors",
+    "description": "Sixteen monitors showing empty galleries. Fourteen cameras running. One dark. Camera 7 — that covers the Night Watch Gallery. But camera 3 catches your eye. The locker room. There's someone or something moving down there.",
     "location": "security_office",
     "fixture": true
   },
   {
     "id": "logbook",
-    "name": "a security logbook",
+    "name": "security logbook",
     "description": "Dekker's logbook, open to tonight's entry. His handwriting gets progressively worse toward the bottom of the page. The last line reads: 'The eyes moved.'",
     "location": "security_office",
     "fixture": true
   },
   {
     "id": "cannon",
-    "name": "a bronze cannon",
+    "name": "bronze cannon",
     "description": "A VOC cannon from 1633, aimed at nothing in particular. Heavy, cold, and hollow. Very hollow. You shine your flashlight down the barrel. There's something inside that definitely wasn't there in 1633.",
     "location": "gallery_1_5",
     "fixture": true
   },
   {
-    "id": "dekker",
-    "name": "a test fixture",
-    "description": "A simple test fixture used for testing purposes. It has a basic design and is not meant for any specific use. It serves as a placeholder item in the game.",
-    "location": "nightwatch_gallery",
-    "fixture": true
-  },
-  {
     "id": "tube",
-    "name": "a metal tube",
+    "name": "metal tube",
     "description": "A small waterproof tube, the kind used for storing documents. It was inside the cannon barrel. Someone used a seventeenth century weapon as a dead drop. You have to admire the audacity.",
     "location": "gallery_1_5",
     "fixture": false
+  },
+  {
+    "id": "desk",
+    "name": "Dekker's desk",
+    "description": "A standard issue security desk. Coffee mug, duty roster, the particular sadness of a workplace after hours. If you look underneath — and you do, because sixteen years — there's a sticky note on the underside of the drawer.",
+    "location": "security_office",
+    "fixture": true
+  },
+  {
+    "id": "sticky_note",
+    "name": "sticky note",
+    "description": "Stuck to the underside of Dekker's desk drawer. Four digits: 1642. The year the Night Watch was painted. Whoever chose this combination has either a sense of humour or very poor judgment about security.",
+    "location": "security_office",
+    "fixture": true,
+    "trigger": "examine:desk"
+  },
+  {
+    "id": "restoration_notes",
+    "name": "restoration notes",
+    "description": "A single folded document. Restoration schedules, official looking, stamped and signed. Except the signature is slightly wrong — you've seen enough forgeries in sixteen years to know. Someone has been scheduling late night 'restoration sessions' every second Tuesday for two years. Always the same painting.\nAt the bottom, a name. Dr. E. Vermeulen. Head of Restoration.\nIn the margin, handwritten in pencil: 'P.W. — 23:47'.",
+    "location": "lockers",
+    "fixture": false,
+    "trigger": "use:locker"
+  },
+  {
+    "id": "night_watch",
+    "name": "Night Watch",
+    "description": "Two and a half metres tall, three and a half metres wide. Captain Frans Banninck Cocq in black, his lieutenant in yellow, seventeen militiamen and a small girl with a dead chicken on her belt. All frozen mid-stride since 1642. The light falls from nowhere and everywhere at once. You shine your flashlight across the surface. Something is wrong. You've seen the Night Watch before — everyone has. This one is very good. But it's not right. The craquelure pattern is too uniform. Too perfect. Someone spent a long time on this.",
+    "location": "night_watch_gallery",
+    "fixture": true
+  },
+  {
+    "id": "dekker",
+    "name": "security guard Dekker",
+    "description": "Alive, which is more than you expected. Tied to a pipe with his own belt, which is less dignified than he would prefer. He looks at you with the expression of a man who has had a very bad night and knows the paperwork will be worse.",
+    "location": "night_watch_gallery",
+    "fixture": true,
+    "trigger": "use:glass_panel"
+  },
+  {
+    "id": "glass_panel",
+    "name": "glass panel",
+    "description": "The restoration glass, a large transparent box around the painting. There's a reflection in it. Not yours. A faint light source behind the canvas, intermittent, rhythmic. Someone is back there.",
+    "location": "night_watch_gallery",
+    "fixture": true
+  },
+  {
+    "id": "vermeulen",
+    "name": "Dr. E. Vermeulen",
+    "description": "Head of Restoration. Fifty-something, dark clothing, a rolled canvas under her arm. She looks less like a criminal mastermind and more like someone who made one decision two years ago and has been living with the consequences ever since. She's not running. She knew this was coming.",
+    "location": "night_watch_gallery",
+    "fixture": true,
+    "trigger": "use:glass_panel"
+  },
+  {
+    "id": "knife",
+    "name": "kitchen knife",
+    "description": "A professional chef's knife from the restaurant kitchen, the kind that costs more than your first car. It's on the floor near Dekker. There's no blood on it. Dekker is relieved about this too.",
+    "location": "night_watch_gallery",
+    "fixture": false,
+    "trigger": "use:glass_panel"
+  },
+  {
+    "id": "replacement_painting",
+    "name": "rolled canvas",
+    "description": "Behind the access panel, wrapped in archival paper, is a canvas. You unroll a corner with your pen — you're not an idiot. It's the Night Watch. Or rather, it's the original Night Watch. The one currently on the wall is not.",
+    "location": "night_watch_gallery",
+    "fixture": true,
+    "trigger": "use:glass_panel"
+  },
+  {
+    "id": "phone",
+    "name": "burner phone",
+    "description": "Found in the open crate in the Philips Wing. One contact saved: 'V'. Three messages, all in the last week. The last one reads: 'Tonight. Final transfer. Don't be late.' The timestamp is 11:47 PM. Two hours before Dekker called you.",
+    "location": "philips_wing",
+    "fixture": false,
+    "trigger": "examine:crate"
+  },
+  {
+    "id": "restoration_badge",
+    "name": "access badge",
+    "description": "A staff badge, dropped near the running scuff marks in Gallery of Honour III. Name: Dr. E. Vermeulen. Head of Restoration. The photo shows a tired looking woman in her fifties who apparently stopped caring about being caught sometime around midnight.",
+    "location": "honour_gallery_2",
+    "fixture": false
+  },
+  {
+    "id": "sign",
+    "name": "directional sign",
+    "description": "A museum waymarker, the kind you find at every junction. Arrows pointing in various directions. 'Eregalerij - 2e verdieping', 'Garderobe ↑', 'Toiletten ↓', 'Kluisjes ↓', 'Café ←'. And in the corner, slightly faded: 'P.W. →'.",
+    "location": "main_entrance",
+    "fixture": true
   }
 ]

@@ -26,7 +26,7 @@
   {
     "id": "security_office",
     "name": "the security office",
-    "description": "Security office.\nA small room that smells like stale coffee and quiet desperation. The kind of job where you watch sixteen monitors showing nothing happening, eight hours a night, five nights a week. Dekker had been doing this for eleven years, according to the duty roster pinned to the wall.\nEleven years of nothing happening.\nUntil tonight.\nThe monitors are still running. Fourteen cameras showing empty galleries, long shadows, the occasional reflection that makes your hand drift toward your holster before your brain catches up. One monitor is dark. Camera 7 — according to the label. You check the map on the wall.\nOn the desk: a logbook, open to tonight's entry. Dekker's handwriting gets progressively worse toward the bottom of the page. The last line is just three words.\n\"The eyes moved.\"",
+    "description": "Security office.\nA small room that smells like stale coffee and quiet desperation. The kind of job where you watch sixteen monitors showing nothing happening, eight hours a night, five nights a week. Dekker had been doing this for eleven years, according to the duty roster pinned to the wall.\nEleven years of nothing happening.\nUntil tonight.\nThe monitors are still running. Fourteen cameras showing empty galleries, long shadows, the occasional reflection that makes your hand drift toward your holster before your brain catches up. One monitor is dark. Camera 7 — according to the label. You check the map on the wall.\nOn the desk: a logbook, open to tonight's entry. Dekker's handwriting gets progressively worse toward the bottom of the page.",
     "vdescription": "Dekker's desk. The logbook. Camera 7 still dark.",
     "exits": {
       "south": "museum_shop"
@@ -54,7 +54,7 @@
   },
   {
     "id": "lockers",
-    "name": "the lockers",
+    "name": "the locker room",
     "description": "A long corridor of metal lockers, the kind you find in every museum, every swimming pool, every place where people are briefly separated from their belongings. They all look the same. They all smell the same — that particular combination of old metal and other people's coats.\nMost are empty, doors hanging open. A few are closed.\nYou give one of the closed ones a rattle. Locked. You move on. This is not what you're here for.\nAlthough.\nYou make a mental note. People hide things in lockers.",
     "vdescription": "Rows of metal doors. Some still closed. People hide things in lockers.",
     "exits": {
@@ -245,11 +245,11 @@
     "vdescription": "The scuff mark on the floor. Someone was running.",
     "exits": {
       "south": "honour_gallery_2",
-      "north": "nightwatch_gallery"
+      "north": "night_watch_gallery"
     }
   },
   {
-    "id": "nightwatch_gallery",
+    "id": "night_watch_gallery",
     "name": "the Night Watch Gallery",
     "description": "There it is.\nYou've seen it in books, on postcards, on the tote bags in the shop downstairs. You've seen it reproduced on coffee mugs and mouse pads and the sides of tourist buses. None of it prepared you for this.\nThe Night Watch fills the entire end wall. Captain Frans Banninck Cocq in black, his lieutenant in yellow, seventeen militiamen and a small girl with a dead chicken on her belt, all frozen mid-stride in the moment Rembrandt decided to capture them in 1642. The light falls from nowhere and everywhere at once. The figures push forward out of the darkness as if they're about to step off the canvas entirely.\nYou stand very still.\nThe gallery is enormous, purpose-built, designed around this single painting. Everything in this room exists to serve those two and a half by three and a half metres of oil on canvas. The bench in the middle. The lighting rig above, dark now. The glass panel — part of an ongoing restoration project, a large transparent box around the painting so the restorers can work without the public breathing on it.\nThe glass.\nYou walk closer.\nThe captain's eyes catch your flashlight. Dark pupils, painted straight ahead, following you across the room the way portrait eyes always do.\nExcept.\nYou stop two metres from the glass.\nThere's a reflection in it. Not yours. Something behind the painting — a faint light source, intermittent, rhythmic.\nSomeone is behind the Night Watch.",
     "vdescription": "The captain and his men, frozen mid-stride. The reflection in the glass that started all of this.",

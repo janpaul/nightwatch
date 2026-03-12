@@ -40,14 +40,15 @@ fn main() {
     let script = script::get_script();
     for line in script {
         println!("> {}", line);
+        describe_room(&state);
         state = parser::parse(&line, &state);
     }
 
     while state.is_running {
         let room = rooms::get_room_by_id(state.current_room.as_str()).unwrap();
         println!();
-        describe_room(&state);
         println!("You are in {}", room.name);
+        describe_room(&state);
         let line = rl.readline("> ");
 
         match line {

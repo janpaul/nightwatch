@@ -6,7 +6,7 @@ use crate::state::GameState;
 fn dump_items(items: &[&Item], prefix: &str) {
     if !items.is_empty() {
         let names: Vec<&str> = items.iter()
-            .map(|item| item.id.as_str())
+            .map(|item| item.name.as_str())
             .collect();
         println!("{}: {}", prefix.bold(), names.join(", ").green());
     }
@@ -14,6 +14,7 @@ fn dump_items(items: &[&Item], prefix: &str) {
 
 pub fn handle_look(state: &GameState) -> GameState {
     let room = get_room_by_id(state.current_room.as_str()).unwrap();
+
     // if visited before, show short description, otherwise show long description
     describe_room(state);
 
@@ -23,8 +24,11 @@ pub fn handle_look(state: &GameState) -> GameState {
     let items = get_items_in_room(room.id.as_str(), state);
     dump_items(&items, "You see");
 
-    let fixtures = get_fixtures_in_room(room.id.as_str());
+    let fixtures = get_fixtures_in_room(room.id.as_str(), state);
     dump_items(&fixtures, "The room contains");
 
-    state.clone()
+    GameState {
+        ..state.clone()
+    }
+
 }
